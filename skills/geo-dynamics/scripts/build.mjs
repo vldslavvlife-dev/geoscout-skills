@@ -7,6 +7,7 @@
  * usage: node build.mjs <dynamics.json> <report.html>
  */
 import fs from 'node:fs';
+import monitoring from './monitoring.cjs';
 import { URL } from 'node:url';
 
 const [, , jsonPath, outPath] = process.argv;
@@ -789,6 +790,7 @@ function footer() {
 /* ---------- сборка страниц ---------- */
 
 const pages = [];
+const analysis = d.monitoring ? monitoring.render(d, {esc, chunk, kpiStrip}) : null;
 
 // Стр. 1 — хиро + сводка
 pages.push(`
@@ -828,13 +830,15 @@ if (d.matrix && (d.matrix.rows || []).length) pages.push(...matrixPages(d.matrix
 if (d.competitors && (d.competitors.rows || []).length)
   pages.push(...dynamicsTablePages(d.competitors, 'КОНКУРЕНТ', 'КОНКУРЕНТЫ'));
 
-// Стр. — сильные/слабые запросы (win/loss) — сразу после таблицы конкурентов
-if (d.movers && ((d.movers.win || {}).items || (d.movers.loss || {}).items))
+// Стр. — сводка запросов или прежний блок win/loss — сразу после таблицы конкурентов
+if (analysis) pages.push(analysis.overview);
+else if (d.movers && ((d.movers.win || {}).items || (d.movers.loss || {}).items))
   pages.push(...moversPage(d.movers));
 
 // Единый раздел «Профиль бренда и конкурентов»: бренд, его лестница, затем
 // конкуренты с лестницей прямо в каждой карточке.
 if (d.brand_profile) pages.push(...brandProfilePage(d.brand_profile));
+if (analysis) pages.push(analysis.objections);
 if (d.presence_quality && presenceTotal(d.presence_quality.levels) > 0)
   pages.push(presenceQualityPage(d.presence_quality));
 
@@ -854,7 +858,7 @@ if (d.competitor_profiles && (d.competitor_profiles.cards || []).length) {
 }
 
 // Стр. — структура источников + восприятие (компактные, на одной странице)
-if (d.sources || d.perception) {
+if (analysis || d.sources || d.perception) {
   const hasSources = d.sources && (d.sources.rows || []).length;
   const hasPerception = d.perception && (d.perception.tiles || []).length;
   // Оценка высоты (мм): два блока живут на одной странице, только если влезают —
@@ -871,7 +875,11 @@ if (d.sources || d.perception) {
         : 0)
     : 0;
 
-  if (hasSources && hasPerception && srcMm + percMm > 266.8) {
+  if (analysis) {
+    if (hasSources) pages.push(sourcesBlock(d.sources));
+    pages.push(analysis.domains);
+    if (hasPerception) pages.push(perceptionBlock(d.perception));
+  } else if (hasSources && hasPerception && srcMm + percMm > 266.8) {
     pages.push(sourcesBlock(d.sources));
     pages.push(perceptionBlock(d.perception));
   } else {
@@ -902,6 +910,7 @@ if (d.citations && confirmedCitationRows.length) {
 }
 
 // Стр. — репутация (опционально, только при наличии негатива; до 3 страниц)
+if (analysis) pages.push(analysis.negative);
 if (d.reputation) pages.push(...reputationPage(d.reputation));
 
 // Финальная — краткие выводы (+ врезка внешних факторов) + футер.
@@ -959,9 +968,11 @@ conclPages.forEach((items, i) => {
 });
 
 // Приложение после выводов: все исходные промпты, без отбора по результатам.
-if (d.prompt_details && (d.prompt_details.rows || []).length) pages.push(...promptDetailPages(d.prompt_details));
+if (!analysis && d.prompt_details && (d.prompt_details.rows || []).length) pages.push(...promptDetailPages(d.prompt_details));
 
 /* ---------- HTML ---------- */
+
+if (analysis) pages.push(...analysis.appendix);
 
 const css = `
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -1158,11 +1169,12 @@ const html = `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>${css}</style>
+<style>${css}${analysis ? monitoring.css : ''}</style>
 </head>
 <body>
 ${pages.map((p, i) => `<section class="page" data-page="${i + 1}">${p}</section>`).join('\n')}
 <script>
+${analysis ? "window.addEventListener('load', () => document.fonts.ready.then(" + monitoring.paginate.toString() + "));" : ""}
 // Диагностика переполнения: .page имеет overflow:hidden, поэтому лишний контент
 // молча обрезается в PDF. Скрипт помечает такие страницы data-overflow="<px>".
 // Читается через: chrome --headless --dump-dom | grep data-overflow

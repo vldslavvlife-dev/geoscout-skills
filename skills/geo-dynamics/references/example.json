@@ -1,316 +1,906 @@
 {
   "lang": "ru",
   "brand": {
-    "name": "Пример бренда"
+    "name": "Лидвика CRM"
   },
-  "comparison_label": "1–7 октября → 8–14 октября 2026",
+  "comparison_label": "1–7 декабря → 8–14 декабря 2026",
   "hero": {
-    "eyebrow": "ДЕМОНСТРАЦИОННЫЙ ОТЧЁТ",
-    "title": "Динамика видимости в ответах ИИ",
-    "lead": "**Синтетические данные, без реальных брендов.** Сравнение двух недель: по 300 содержательных ответов, одинаковые запросы и три платформы.",
+    "eyebrow": "Учебный пример · Вымышленные бренды и данные",
+    "title": "Динамика видимости в ИИ",
+    "lead": "Охват вырос с 40% до 60%. ИИ стал чаще называть Лидвику при выборе CRM для отдела продаж, но перестал упоминать её в ответах о работе с филиалами.",
     "kpis": [
       {
-        "value": "40%",
         "label": "ОХВАТ ОТВЕТОВ",
-        "note": "30% → 40% · +10 пп",
-        "tone": "pos"
+        "value": "60%",
+        "note": "+20 п.п.",
+        "value_tone": "pos"
       },
       {
-        "value": "34,78%",
+        "value": "42,9%",
         "label": "ДОЛЯ ГОЛОСА",
-        "note": "30% → 34,78%",
-        "tone": "mut"
+        "note": "было 25%"
       },
       {
-        "value": "2 из 3",
-        "label": "ПОЗИЦИЯ В ГРУППЕ",
-        "note": "Без изменения позиции"
+        "value": "1 из 3",
+        "label": "ПОЗИЦИЯ",
+        "note": "было 3 из 3"
       },
       {
-        "value": "ChatGPT",
-        "label": "ДРАЙВЕР РОСТА",
-        "note": "+15 пп охвата",
-        "tone": "pos"
-      }
-    ]
-  },
-  "summary": {
-    "title": "Что изменилось за неделю",
-    "lead": "Бренд упомянут в **120 из 300** ответов против 90 из 300. Общий пул упоминаний трёх участников вырос с 300 до 345.",
-    "tiles": [
-      {
-        "label": "ОХВАТ ОТВЕТОВ",
-        "before": "30",
-        "after": "40%",
-        "note": "+10 пп",
-        "tone": "pos"
-      },
-      {
-        "label": "ДОЛЯ ГОЛОСА",
-        "before": "30",
-        "after": "34,78%",
-        "note": "+4,78 пп",
-        "tone": "mut"
-      },
-      {
-        "label": "УПОМИНАНИЯ",
-        "before": "90",
-        "after": "120",
-        "note": "+30 ответов",
-        "tone": "pos"
-      },
-      {
-        "label": "РАЗРЫВ ДО ЛИДЕРА",
-        "before": "20",
-        "after": "4,35 пп",
-        "note": "Разница долей голоса",
-        "tone": "pos"
+        "value": "6",
+        "label": "ЗАПРОСЫ",
+        "note": "5 с ответами"
       }
     ]
   },
   "platforms": {
-    "title": "Охват вырос на всех трёх платформах",
-    "lead": "У каждой платформы — по 100 ответов в каждом окне. Пул упоминаний участников: ChatGPT 120 → 140, Claude 100 → 115, Gemini 80 → 90.",
+    "title": "Охват по платформам",
+    "lead": "В расчёт входят только содержательные ответы. Пустая база отмечена прочерком.",
     "rows": [
       {
         "name": "ChatGPT",
         "reach": [
-          "40.0",
-          "55.0%"
-        ],
-        "sov": [
-          "33.33",
-          "39.29%"
+          "40.0%",
+          "60.0%"
         ],
         "mentions": [
-          "40",
-          "55"
+          "2 из 5",
+          "3 из 5"
+        ],
+        "sov": [
+          "25.0%",
+          "42.9%"
         ],
         "_coverage_bases": [
-          100,
-          100
-        ],
-        "is_brand": false
+          5,
+          5
+        ]
       },
       {
         "name": "Claude",
         "reach": [
-          "30.0",
-          "40.0%"
-        ],
-        "sov": [
-          "30",
-          "34.78%"
+          "60.0%",
+          "60.0%"
         ],
         "mentions": [
-          "30",
-          "40"
+          "3 из 5",
+          "3 из 5"
+        ],
+        "sov": [
+          "42.9%",
+          "42.9%"
         ],
         "_coverage_bases": [
-          100,
-          100
-        ],
-        "is_brand": false
+          5,
+          5
+        ]
       },
       {
         "name": "Gemini",
         "reach": [
-          "20.0",
-          "25.0%"
-        ],
-        "sov": [
-          "25",
-          "27.78%"
+          "20.0%",
+          "60.0%"
         ],
         "mentions": [
-          "20",
-          "25"
+          "1 из 5",
+          "3 из 5"
+        ],
+        "sov": [
+          "11.1%",
+          "42.9%"
         ],
         "_coverage_bases": [
-          100,
-          100
-        ],
-        "is_brand": false
-      }
-    ]
-  },
-  "drivers": {
-    "title": "Главный сдвиг — охват ChatGPT",
-    "lead": "Все изменения ниже описывают наблюдаемые результаты. Причины роста по этим данным не установлены.",
-    "cards": [
-      {
-        "name": "ChatGPT",
-        "badge": "+15 ПП ОХВАТА",
-        "dir": "pos",
-        "text": "**55 из 100** ответов содержат бренд против 40 из 100 ранее. Это половина общего прироста упоминаний бренда: 15 из 30."
-      },
-      {
-        "name": "Claude и Gemini",
-        "badge": "+10 И +5 ПП",
-        "dir": "pos",
-        "text": "Claude добавил 10 ответов с упоминанием, Gemini — 5. Рост распределён между всеми платформами."
+          5,
+          5
+        ]
       }
     ]
   },
   "clusters": {
-    "title": "Рост заметен в обеих темах",
-    "lead": "По 150 ответов на тему в каждом окне. Пул упоминаний участников: выбор продукта 180 → 195, сравнение вариантов 120 → 150.",
+    "title": "Охват по темам",
+    "lead": "В расчёт входят только содержательные ответы. Пустая база отмечена прочерком.",
     "rows": [
       {
-        "name": "Выбор продукта",
+        "name": "Выбор CRM",
         "reach": [
-          "40.0",
+          "33.3%",
           "50.0%"
         ],
-        "sov": [
-          "33.33",
-          "38.46%"
-        ],
         "mentions": [
-          "60",
-          "75"
+          "2 из 6",
+          "3 из 6"
+        ],
+        "sov": [
+          "20.0%",
+          "33.3%"
         ],
         "_coverage_bases": [
-          150,
-          150
-        ],
-        "is_brand": false
+          6,
+          6
+        ]
       },
       {
-        "name": "Сравнение вариантов",
+        "name": "Возможности CRM",
         "reach": [
-          "20.0",
-          "30.0%"
-        ],
-        "sov": [
-          "25",
-          "30%"
+          "44.4%",
+          "66.7%"
         ],
         "mentions": [
-          "30",
-          "45"
+          "4 из 9",
+          "6 из 9"
+        ],
+        "sov": [
+          "28.6%",
+          "50.0%"
         ],
         "_coverage_bases": [
-          150,
-          150
-        ],
-        "is_brand": false
+          9,
+          9
+        ]
       }
     ]
   },
+  "monitoring": {
+    "mode": "dynamics",
+    "prompts": [
+      {
+        "id": "demo-1",
+        "text": "Какую CRM выбрать для отдела продаж?"
+      },
+      {
+        "id": "demo-2",
+        "text": "Какая CRM подойдёт компании с тремя филиалами?"
+      },
+      {
+        "id": "demo-3",
+        "text": "В каких CRM есть импорт сделок из Excel?"
+      },
+      {
+        "id": "demo-4",
+        "text": "Какие CRM поддерживают интеграцию с телефонией?"
+      },
+      {
+        "id": "demo-5",
+        "text": "Какую CRM можно запустить за один день?"
+      },
+      {
+        "id": "demo-6",
+        "text": "В какой CRM есть отчёты по регионам?"
+      }
+    ],
+    "providers": [
+      {
+        "name": "ChatGPT",
+        "slug": "chatgpt"
+      },
+      {
+        "name": "Claude",
+        "slug": "claude"
+      },
+      {
+        "name": "Gemini",
+        "slug": "gemini"
+      }
+    ],
+    "own_domains": [
+      "lidvika.example"
+    ],
+    "competitor_domains": [
+      "voronella.example",
+      "clientori.example"
+    ],
+    "previous": [
+      {
+        "id": "a0",
+        "prompt_id": "demo-1",
+        "provider_slug": "chatgpt",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://crm-guide.example/sales",
+            "title": "Обзор систем для отдела продаж",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          },
+          {
+            "url": "https://crm-guide.example/pricing",
+            "title": "Сравнение тарифов",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a1",
+        "prompt_id": "demo-1",
+        "provider_slug": "claude",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://crm-guide.example/sales",
+            "title": "Обзор систем для отдела продаж",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "prompt_id": "demo-1",
+        "provider_slug": "gemini",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": []
+      },
+      {
+        "id": "a3",
+        "prompt_id": "demo-2",
+        "provider_slug": "chatgpt",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "Лидвика CRM подходит для работы с воронкой продаж.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://tools.example/regions",
+            "title": "Работа с филиалами",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a4",
+        "prompt_id": "demo-2",
+        "provider_slug": "claude",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "Лидвика CRM подходит для работы с воронкой продаж.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://tools.example/regions",
+            "title": "Работа с филиалами",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a5",
+        "prompt_id": "demo-2",
+        "provider_slug": "gemini",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": []
+      },
+      {
+        "id": "a6",
+        "prompt_id": "demo-3",
+        "provider_slug": "chatgpt",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://tools.example/sale",
+            "title": "Автоматизация продаж",
+            "brand_page_verification": {
+              "status": "confirmed"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a7",
+        "prompt_id": "demo-3",
+        "provider_slug": "claude",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "Лидвика CRM подходит для работы с воронкой продаж.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://press.example/cloud",
+            "title": "Облачные решения",
+            "brand_page_verification": {
+              "status": "unverifiable"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a8",
+        "prompt_id": "demo-3",
+        "provider_slug": "gemini",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "Лидвика CRM подходит для работы с воронкой продаж.",
+        "claims": [],
+        "citations": []
+      },
+      {
+        "id": "a9",
+        "prompt_id": "demo-4",
+        "provider_slug": "chatgpt",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "В Лидвике есть телефония, но сводные отчёты доступны только за доплату.",
+        "claims": [
+          {
+            "label": "Доплата за аналитику",
+            "quote": "В Лидвике есть телефония, но сводные отчёты доступны только за доплату."
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://docs.lidvika.example/phone",
+            "title": "Справка",
+            "brand_page_verification": {
+              "status": "confirmed"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a10",
+        "prompt_id": "demo-4",
+        "provider_slug": "claude",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://voronella.example/pricing",
+            "title": "Тарифы",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a11",
+        "prompt_id": "demo-4",
+        "provider_slug": "gemini",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": []
+      },
+      {
+        "id": "a12",
+        "prompt_id": "demo-5",
+        "provider_slug": "chatgpt",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": []
+      },
+      {
+        "id": "a13",
+        "prompt_id": "demo-5",
+        "provider_slug": "claude",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "negative",
+        "response_text": "Лидвика требует ручной настройки каждого этапа продаж.",
+        "claims": [
+          {
+            "label": "Сложная настройка",
+            "quote": "Лидвика требует ручной настройки каждого этапа продаж."
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://crm-guide.example/pricing",
+            "title": "Сравнение тарифов",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a14",
+        "prompt_id": "demo-5",
+        "provider_slug": "gemini",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-05T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": []
+      }
+    ],
+    "current": [
+      {
+        "id": "b0",
+        "prompt_id": "demo-1",
+        "provider_slug": "chatgpt",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "Лидвика CRM подходит для работы с воронкой продаж.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://crm-guide.example/sales",
+            "title": "Обзор систем для отдела продаж",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          },
+          {
+            "url": "https://crm-guide.example/pricing",
+            "title": "Сравнение тарифов",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b1",
+        "prompt_id": "demo-1",
+        "provider_slug": "claude",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "Лидвика CRM подходит для работы с воронкой продаж.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://crm-guide.example/sales",
+            "title": "Обзор систем для отдела продаж",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b2",
+        "prompt_id": "demo-1",
+        "provider_slug": "gemini",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "Лидвика CRM подходит для работы с воронкой продаж.",
+        "claims": [],
+        "citations": []
+      },
+      {
+        "id": "b3",
+        "prompt_id": "demo-2",
+        "provider_slug": "chatgpt",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://tools.example/regions",
+            "title": "Работа с филиалами",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b4",
+        "prompt_id": "demo-2",
+        "provider_slug": "claude",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://tools.example/regions",
+            "title": "Работа с филиалами",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b5",
+        "prompt_id": "demo-2",
+        "provider_slug": "gemini",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": []
+      },
+      {
+        "id": "b6",
+        "prompt_id": "demo-3",
+        "provider_slug": "chatgpt",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "Лидвика CRM подходит для работы с воронкой продаж.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://tools.example/sale",
+            "title": "Автоматизация продаж",
+            "brand_page_verification": {
+              "status": "confirmed"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b7",
+        "prompt_id": "demo-3",
+        "provider_slug": "claude",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://press.example/cloud",
+            "title": "Облачные решения",
+            "brand_page_verification": {
+              "status": "unverifiable"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b8",
+        "prompt_id": "demo-3",
+        "provider_slug": "gemini",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "Лидвика CRM подходит для работы с воронкой продаж.",
+        "claims": [],
+        "citations": []
+      },
+      {
+        "id": "b9",
+        "prompt_id": "demo-4",
+        "provider_slug": "chatgpt",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "В Лидвике есть телефония, но сводные отчёты доступны только за доплату.",
+        "claims": [
+          {
+            "label": "Доплата за аналитику",
+            "quote": "В Лидвике есть телефония, но сводные отчёты доступны только за доплату."
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://docs.lidvika.example/phone",
+            "title": "Справка",
+            "brand_page_verification": {
+              "status": "confirmed"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b10",
+        "prompt_id": "demo-4",
+        "provider_slug": "claude",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "neutral",
+        "response_text": "Лидвика CRM подходит для работы с воронкой продаж.",
+        "claims": [],
+        "citations": [
+          {
+            "url": "https://voronella.example/pricing",
+            "title": "Тарифы",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b11",
+        "prompt_id": "demo-4",
+        "provider_slug": "gemini",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": []
+      },
+      {
+        "id": "b12",
+        "prompt_id": "demo-5",
+        "provider_slug": "chatgpt",
+        "competitors_mentioned": [
+          "Воронелла",
+          "Клиентори"
+        ],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": false,
+        "sentiment": null,
+        "response_text": "Воронелла и Клиентори позволяют вести сделки.",
+        "claims": [],
+        "citations": []
+      },
+      {
+        "id": "b13",
+        "prompt_id": "demo-5",
+        "provider_slug": "claude",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "negative",
+        "response_text": "Лидвика требует ручной настройки каждого этапа продаж.",
+        "claims": [
+          {
+            "label": "Сложная настройка",
+            "quote": "Лидвика требует ручной настройки каждого этапа продаж."
+          }
+        ],
+        "citations": [
+          {
+            "url": "https://crm-guide.example/pricing",
+            "title": "Сравнение тарифов",
+            "brand_page_verification": {
+              "status": "not_found"
+            }
+          }
+        ]
+      },
+      {
+        "id": "b14",
+        "prompt_id": "demo-5",
+        "provider_slug": "gemini",
+        "competitors_mentioned": [],
+        "created_at": "2026-12-11T12:00:00Z",
+        "brand_mentioned": true,
+        "sentiment": "negative",
+        "response_text": "В Лидвике долго настраивать воронку, поэтому запустить её за день сложно.",
+        "claims": [
+          {
+            "label": "Сложная настройка",
+            "quote": "В Лидвике долго настраивать воронку, поэтому запустить её за день сложно."
+          }
+        ],
+        "citations": []
+      }
+    ]
+  },
+  "brand_profile": {
+    "eyebrow": "Восприятие бренда",
+    "title": "Как ИИ описывает Лидвику",
+    "paragraphs": [
+      "В ответах Лидвика появляется как сервис для управления воронкой продаж. При обсуждении быстрого запуска ИИ предупреждает, что этапы придётся настроить вручную."
+    ]
+  },
+  "conclusions": {
+    "title": "Что видно по ответам",
+    "items": [
+      "Все три платформы упоминают бренд при выборе CRM для отдела продаж. В ответах о филиалах Лидвика отсутствует.",
+      "По запросу об импорте из Excel общий охват остался прежним. ChatGPT начал упоминать бренд, а Claude перестал.",
+      "Оба негативных ответа касаются сложности настройки. По запросу о региональных отчётах нет данных."
+    ]
+  },
+  "footer": "Лидвика CRM · Вымышленные данные · Декабрь 2026",
   "competitors": {
-    "title": "Разрыв до лидера сократился",
-    "lead": "Три вымышленных участника. Общая база — 300 ответов на период. Общий пул упоминаний — 300 → 345; один участник считается один раз на ответ.",
+    "title": "Кого называют платформы",
+    "lead": "Из 15 ответов в девяти упоминается Лидвика. В остальных шести ИИ называет Воронеллу и Клиентори.",
     "rows": [
       {
-        "name": "Конкурент А",
+        "name": "Лидвика CRM",
+        "is_brand": true,
         "reach": [
-          "50.0",
-          "45.0%"
+          "40%",
+          "60%"
         ],
         "sov": [
-          "50",
-          "39.13%"
+          "25%",
+          "42.9%"
         ],
         "mentions": [
-          "150",
-          "135"
+          "6",
+          "9"
         ],
         "_coverage_bases": [
-          300,
-          300
-        ],
-        "is_brand": false
+          15,
+          15
+        ]
       },
       {
-        "name": "Пример бренда",
+        "name": "Воронелла",
+        "is_brand": false,
         "reach": [
-          "30.0",
-          "40.0%"
+          "60%",
+          "40%"
         ],
         "sov": [
-          "30",
-          "34.78%"
+          "37.5%",
+          "28.6%"
         ],
         "mentions": [
-          "90",
-          "120"
+          "9",
+          "6"
         ],
         "_coverage_bases": [
-          300,
-          300
-        ],
-        "is_brand": true
+          15,
+          15
+        ]
       },
       {
-        "name": "Конкурент Б",
+        "name": "Клиентори",
+        "is_brand": false,
         "reach": [
-          "20.0",
-          "30.0%"
+          "60%",
+          "40%"
         ],
         "sov": [
-          "20",
-          "26.09%"
+          "37.5%",
+          "28.6%"
         ],
         "mentions": [
-          "60",
-          "90"
+          "9",
+          "6"
         ],
         "_coverage_bases": [
-          300,
-          300
-        ],
-        "is_brand": false
+          15,
+          15
+        ]
       }
     ]
   },
   "presence_quality": {
-    "title": "Бренд чаще получает аргументированное присутствие",
-    "lead": "База: 90 → 120 ответов с упоминанием бренда. Это синтетическая иллюстрация пяти уровней присутствия.",
-    "before_levels": {
-      "mention": 30,
-      "alternative": 10,
-      "argued": 30,
-      "primary": 15,
-      "leader": 5
-    },
+    "title": "Как ИИ представляет Лидвику",
     "levels": {
-      "mention": 25,
-      "alternative": 15,
-      "argued": 45,
-      "primary": 25,
-      "leader": 10
+      "mention": 7,
+      "alternative": 2,
+      "argued": 0,
+      "primary": 0,
+      "leader": 0
+    },
+    "before_levels": {
+      "mention": 5,
+      "alternative": 1,
+      "argued": 0,
+      "primary": 0,
+      "leader": 0
     }
   },
-  "perception": {
-    "title": "Тональность упоминаний",
-    "lead": "База оценённых упоминаний: 90 → 120. Негативных оценок в этом синтетическом примере нет.",
-    "tiles": [
+  "drivers": {
+    "title": "Что видно по отдельным платформам",
+    "cards": [
       {
-        "label": "НЕЙТРАЛЬНО",
-        "before": "70",
-        "after": "60%",
-        "note": "63 → 72 ответа",
-        "tone": "mut"
+        "name": "ChatGPT",
+        "dir": "pos",
+        "badge": "60.0%",
+        "text": "На первой неделе — 2 из 5. На второй — 3 из 5."
       },
       {
-        "label": "ПОЗИТИВНО",
-        "before": "30",
-        "after": "40%",
-        "note": "27 → 48 ответов",
-        "tone": "pos"
+        "name": "Claude",
+        "dir": "mut",
+        "badge": "60.0%",
+        "text": "На первой неделе — 3 из 5. На второй — 3 из 5."
+      },
+      {
+        "name": "Gemini",
+        "dir": "pos",
+        "badge": "60.0%",
+        "text": "На первой неделе — 1 из 5. На второй — 3 из 5."
       }
     ]
-  },
-  "conclusions": {
-    "title": "Главные изменения",
-    "items": [
-      "**Охват вырос на 10 пп:** с 30% до 40%, или с 90 до 120 ответов с упоминанием. Набор запросов, платформы и объём двух окон одинаковы.",
-      "**ChatGPT дал половину прироста:** +15 ответов из общих +30. Claude и Gemini также выросли.",
-      "**Разрыв до Конкурента А сократился:** с 20 до 4,35 пп доли голоса. Позиция бренда в группе осталась второй.",
-      "Доля сильных уровней присутствия выросла с **55,6% до 66,7%** от упоминаний бренда. Причина изменений по этому примеру не установлена.",
-      "**Все данные вымышлены.** В примере нет реальных компаний, публикаций и цитат источников. Он показывает структуру отчёта, а не результаты мониторинга."
-    ]
-  },
-  "footer": "ДЕМО · Вымышленные данные · Пример бренда · октябрь 2026"
+  }
 }
